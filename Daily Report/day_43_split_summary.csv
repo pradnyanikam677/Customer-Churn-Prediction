@@ -1,0 +1,4 @@
+Dataset,Customers,Share of data (%),Churned,Retained,Churn rate (%)
+Original data,8000,100.0,1440,6560,18.0
+Training set,6400,80.0,1152,5248,18.0
+Test set,1600,20.0,288,1312,18.0

@@ -1,0 +1,10 @@
+Model,Metric,Training set,Test set
+"Logistic Regression (baseline, threshold 0.5)",Accuracy,0.8425,0.8469
+"Logistic Regression (baseline, threshold 0.5)",Precision,0.6622,0.6937
+"Logistic Regression (baseline, threshold 0.5)",Recall,0.2552,0.2674
+"Logistic Regression (baseline, threshold 0.5)",F1-score,0.3684,0.386
+"Logistic Regression (baseline, threshold 0.5)",ROC-AUC,0.817,0.812
+"Logistic Regression (baseline, threshold 0.5)",True negatives,5098,1278
+"Logistic Regression (baseline, threshold 0.5)",False positives,150,34
+"Logistic Regression (baseline, threshold 0.5)",False negatives,858,211
+"Logistic Regression (baseline, threshold 0.5)",True positives,294,77
